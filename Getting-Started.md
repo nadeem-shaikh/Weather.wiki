@@ -23,6 +23,11 @@ $ mvn jetty:run
 
 Access http://localhost:8080/Weather
 
+# Steps to Run test cases
+
+$ mvn test
+
+
 # Steps To import this project into Eclipse IDE
 
 $ mvn eclipse:eclipse
